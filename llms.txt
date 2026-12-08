@@ -1,10 +1,10 @@
 # leptos-map-search
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Map search/typeahead component for Leptos: filter and select countries with keyboard navigation. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [leptos-map-search](https://docs.rs/leptos-map-search): v?, 
+- [leptos-map-search](https://docs.rs/leptos-map-search): v0.1.1, Map search/typeahead component for Leptos: filter and select countries with keyboard navigation
 
 ## Docs
 
